@@ -27,4 +27,4 @@ AI engineer and data scientist in the UAE (Golden Visa till 2032, so no sponsors
 - OpenAI API: Fine-Tuning; LLMs: Text Classification for NLP using BERT; Azure AI for Developers (LinkedIn Learning)
 - **In progress:** Microsoft Azure AI-103, Palantir Foundry Data Engineer
 
-Connect: [Portfolio](https://yousufagha.github.io), [LinkedIn](https://www.linkedin.com/in/yousuf-agha/), [X](https://x.com/drsmartfish), [Kaggle](https://www.kaggle.com/yousufagha), [Hugging Face](https://huggingface.co/yousufagha)
+Connect: [Portfolio](https://yousufagha.github.io), [LinkedIn](https://www.linkedin.com/in/yousuf-agha/), [X](https://x.com/drsmartfish), [Kaggle](https://www.kaggle.com/yousufagha), [Hugging Face](https://huggingface.co/yousufagha), [Google Developer Profile](https://g.dev/yousufagha), [Microsoft Learn](https://learn.microsoft.com/en-us/users/yousufagha/)
