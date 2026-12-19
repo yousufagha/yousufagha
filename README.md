@@ -11,7 +11,7 @@ AI engineer and data scientist in the UAE (Golden Visa till 2032, so no sponsors
 ### Projects
 
 - [Dubai Real Estate and Golden Visa Analysis](https://github.com/yousufagha/ai-recommendations-portfolio): 1.8 million Dubai sales and 10.7 million rent contract lines from Dubai Land Department open data, analysed around the AED 2 million Golden Visa line ([live page](https://yousufagha.github.io/ai-recommendations-portfolio/))
-- [Alfaaz](https://github.com/MZainKh/alfaaz): contributor and reviewer on an open-source Android lyrics app; added Arabic-to-Latin song title matching in Kotlin
+- [Alfaaz](https://github.com/MZainKh/alfaaz): contributor and reviewer on an open-source Android lyrics app. [12 merged pull requests](https://github.com/MZainKh/alfaaz/pulls?q=is%3Apr+author%3Ayousufagha+is%3Amerged), including Arabic-to-Latin song title matching in Kotlin, and 14 reviews of the maintainer's pull requests that caught three bugs before they merged ([write-up](https://yousufagha.github.io/blog/2026-12-10-lyrics-across-scripts/))
 - [Job Market Insights Dashboard](https://github.com/yousufagha/ITW601): team lead; scraped 9,000+ Australian entry-level IT job ads and built dashboards by role, city and skill
 - [Beats by Dre Consumer Insights](https://github.com/yousufagha/beats-by-dre-externship): sentiment pipeline over 1,200+ reviews, 8 products, 5 markets
 - [Runway Radar](https://github.com/yousufagha/runway-radar): fashion trend detection from runway imagery and editorial text
