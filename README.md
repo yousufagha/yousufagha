@@ -15,7 +15,7 @@ AI engineer and data scientist in the UAE (Golden Visa till 2032, so no sponsors
 
 ### Projects
 
-- [Paperwork Desk](https://github.com/yousufagha/pile-showcase): a messy pile in, answers you can check. Orders, deliveries, invoices and payments, matched to show what is still owed. AI reads, it never decides ([live demo](https://yousufagha.github.io/pile-showcase/), [54-second film](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4))
+- [Paperwork Desk](https://github.com/yousufagha/pile-showcase): a messy pile in, answers you can check. Orders, deliveries, invoices and payments, matched to show what is still owed. AI reads, it never decides ([live demo](https://yousufagha.github.io/pile-showcase/), [short film](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4))
 - [Dubai Real Estate and Golden Visa Analysis](https://github.com/yousufagha/ai-recommendations-portfolio): 1.8 million Dubai sales and 10.7 million rent contract lines from Dubai Land Department open data, analysed around the AED 2 million Golden Visa line ([live page](https://yousufagha.github.io/ai-recommendations-portfolio/))
 - [Job Market Insights Dashboard](https://github.com/yousufagha/ITW601): team lead; scraped 9,000+ Australian entry-level IT job ads and built dashboards by role, city and skill
 - [Beats by Dre Consumer Insights](https://github.com/yousufagha/beats-by-dre-externship): sentiment pipeline over 1,200+ reviews, 8 products, 5 markets
